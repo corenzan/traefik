@@ -13,4 +13,6 @@ services:
 
 networks:
   traefik:
+    # You have to create the network manually before starting Traefik.
+    # e.g. docker network create traefik
     external: true
