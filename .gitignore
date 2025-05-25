@@ -1,4 +1,4 @@
-# Ignore local config.
+# Ignore dynamic Traefik config.
 config/**/*.yml
 
 # Ignore ACME data.
