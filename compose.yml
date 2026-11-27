@@ -1,6 +1,6 @@
 services:
   traefik:
-    image: traefik:3.4
+    image: traefik:3
     restart: unless-stopped
     networks:
       - traefik
